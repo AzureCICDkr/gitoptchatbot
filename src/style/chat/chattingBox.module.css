@@ -1,0 +1,11 @@
+
+
+
+.chatting_box_wrap {
+    flex: 1;
+    padding: 16px;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: #2b2929;
+    position: relative;
+}
